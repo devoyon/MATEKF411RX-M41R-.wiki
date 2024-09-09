@@ -37,7 +37,7 @@ Firmware 4.2.1
 
 One issue that I am seeing with this is that the telemetry issue on the radio goes in and out with this method. I did notice this when the radio was close to the quad but once I moved it away, the issue stopped. 
 
-If you want to download the BF Backup and Dump files, [click here](Eachine-Novice3.zip)
+If you want to download the BF Backup and Dump files, [click here](https://github.com/devoyon/MATEKF411RX-M41R-/blob/main/Eachine-Novice3.zip)
 
 Video 1 of 2. This one is a quick tutorial. Video 2 is a complete start to finish.
 
