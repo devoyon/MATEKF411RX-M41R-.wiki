@@ -40,3 +40,6 @@ One issue that I am seeing with this is that the telemetry issue on the radio go
 If you want to download the BF Backup and Dump files, [click here](https://cdn.shopify.com/s/files/1/0088/4293/6379/files/Eachine-Novice3.zip?v=1596118237)
 
 Video 1 of 2. This one is a quick tutorial. Video 2 is a complete start to finish.
+
+[Video 1](https://youtu.be/PWW65X8aIX4)
+[Video 2](https://youtu.be/7jzykpYu7qo)
