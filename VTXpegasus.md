@@ -29,3 +29,5 @@ Eachine Novice-III 135mm 2-3S FPV Racing Drone Spare Part 5.8G 40CH Pegasus 25~4
 * Built-in DVR(Video size 1280x720)
 * Auto start when power on
 * Note: Auto-save when Power off is not support, please remember to press the stop button after landing
+
+![Frequencies](https://github.com/devoyon/MATEKF411RX-M41R-/blob/main/10cd6e80-f4b6-4064-a924-697750ff0755.thumb.jpg.5ceaaa093bd05da616f23b811bad2fbb.jpg)
